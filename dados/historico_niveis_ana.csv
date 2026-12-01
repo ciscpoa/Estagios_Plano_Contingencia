@@ -7024,8 +7024,6 @@ Guaiba_PortoAlegre_CaisMaua,2026-11-30 19:00:00,0.94
 Guaiba_PortoAlegre_CaisMaua,2026-11-30 20:00:00,0.94
 Guaiba_PortoAlegre_CaisMaua,2026-11-30 21:00:00,0.92
 Guaiba_PortoAlegre_CaisMaua,2026-11-30 22:00:00,0.91
-Rio_Cai,2025-11-23 23:15:00,2.21
-Rio_Cai,2025-11-23 23:30:00,2.21
 Rio_Cai,2025-11-23 23:45:00,2.21
 Rio_Cai,2025-11-24 00:00:00,2.21
 Rio_Cai,2025-11-24 00:15:00,2.21
@@ -31223,8 +31221,6 @@ Rio_Cai,2026-08-04 14:30:00,4.25
 Rio_Cai,2026-08-04 14:45:00,4.24
 Rio_Cai,2026-08-04 15:00:00,4.24
 Rio_Cai,2026-08-04 15:15:00,4.23
-Rio_Cai_Montenegro,2025-11-23 23:15:00,1.16
-Rio_Cai_Montenegro,2025-11-23 23:30:00,1.16
 Rio_Cai_Montenegro,2025-11-23 23:45:00,1.16
 Rio_Cai_Montenegro,2025-11-24 00:00:00,1.15
 Rio_Cai_Montenegro,2025-11-24 00:15:00,1.15
@@ -66687,8 +66683,8 @@ Rio_Cai_Montenegro,2026-11-30 22:30:00,1.17
 Rio_Cai_Montenegro,2026-11-30 22:45:00,1.17
 Rio_Cai_Montenegro,2026-11-30 23:00:00,1.17
 Rio_Cai_Montenegro,2026-11-30 23:15:00,1.17
-Rio_Gravatai,2025-11-23 23:15:00,2.64
-Rio_Gravatai,2025-11-23 23:30:00,2.64
+Rio_Cai_Montenegro,2026-11-30 23:30:00,1.16
+Rio_Cai_Montenegro,2026-11-30 23:45:00,1.16
 Rio_Gravatai,2025-11-23 23:45:00,2.64
 Rio_Gravatai,2025-11-24 00:00:00,2.64
 Rio_Gravatai,2025-11-24 00:15:00,2.64
@@ -102310,8 +102306,6 @@ Rio_Gravatai,2026-11-30 22:30:00,1.62
 Rio_Gravatai,2026-11-30 22:45:00,1.62
 Rio_Gravatai,2026-11-30 23:00:00,1.62
 Rio_Gravatai,2026-11-30 23:15:00,1.62
-Rio_Jacui_CachoeiraDoSul,2025-11-23 23:15:00,1.27
-Rio_Jacui_CachoeiraDoSul,2025-11-23 23:30:00,1.28
 Rio_Jacui_CachoeiraDoSul,2025-11-23 23:45:00,1.27
 Rio_Jacui_CachoeiraDoSul,2025-11-24 00:00:00,1.27
 Rio_Jacui_CachoeiraDoSul,2025-11-24 00:15:00,1.27
@@ -132661,8 +132655,6 @@ Rio_Jacui_Triunfo,2026-11-30 19:00:00,1.57
 Rio_Jacui_Triunfo,2026-11-30 20:00:00,1.59
 Rio_Jacui_Triunfo,2026-11-30 21:00:00,1.59
 Rio_Jacui_Triunfo,2026-11-30 22:00:00,1.61
-Rio_Taquari_Encantado,2025-11-23 23:15:00,0.49
-Rio_Taquari_Encantado,2025-11-23 23:30:00,0.47
 Rio_Taquari_Encantado,2025-11-23 23:45:00,0.46
 Rio_Taquari_Encantado,2025-11-24 00:00:00,0.45
 Rio_Taquari_Encantado,2025-11-24 00:15:00,0.44
@@ -156835,8 +156827,6 @@ Rio_Taquari_Encantado,2026-08-04 13:00:00,2.28
 Rio_Taquari_Encantado,2026-08-04 13:15:00,2.27
 Rio_Taquari_Encantado,2026-08-04 13:30:00,2.26
 Rio_Taquari_Encantado,2026-08-04 13:45:00,2.25
-Rio_Taquari_Mucum,2025-11-23 23:15:00,1.26
-Rio_Taquari_Mucum,2025-11-23 23:30:00,1.24
 Rio_Taquari_Mucum,2025-11-23 23:45:00,1.22
 Rio_Taquari_Mucum,2025-11-24 00:00:00,1.21
 Rio_Taquari_Mucum,2025-11-24 00:15:00,1.2
@@ -181007,8 +180997,6 @@ Rio_Taquari_Mucum,2026-08-04 14:30:00,3.82
 Rio_Taquari_Mucum,2026-08-04 14:45:00,3.77
 Rio_Taquari_Mucum,2026-08-04 15:00:00,3.72
 Rio_Taquari_Mucum,2026-08-04 15:15:00,3.66
-Rio_Taquari_Taquari,2025-11-23 23:15:00,2.81
-Rio_Taquari_Taquari,2025-11-23 23:30:00,2.8
 Rio_Taquari_Taquari,2025-11-23 23:45:00,2.79
 Rio_Taquari_Taquari,2025-11-24 00:00:00,2.78
 Rio_Taquari_Taquari,2025-11-24 00:15:00,2.78
@@ -216451,8 +216439,10 @@ Rio_Taquari_Taquari,2026-11-30 22:00:00,2.96
 Rio_Taquari_Taquari,2026-11-30 22:15:00,2.96
 Rio_Taquari_Taquari,2026-11-30 22:30:00,2.96
 Rio_Taquari_Taquari,2026-11-30 22:45:00,2.96
-Rio_dos_Sinos_SaoLeopoldo,2025-11-23 23:15:00,1.84
-Rio_dos_Sinos_SaoLeopoldo,2025-11-23 23:30:00,1.84
+Rio_Taquari_Taquari,2026-11-30 23:00:00,2.96
+Rio_Taquari_Taquari,2026-11-30 23:15:00,2.96
+Rio_Taquari_Taquari,2026-11-30 23:30:00,2.95
+Rio_Taquari_Taquari,2026-11-30 23:45:00,2.95
 Rio_dos_Sinos_SaoLeopoldo,2025-11-23 23:45:00,1.84
 Rio_dos_Sinos_SaoLeopoldo,2025-11-24 00:00:00,1.83
 Rio_dos_Sinos_SaoLeopoldo,2025-11-24 00:15:00,1.83
